@@ -44,9 +44,11 @@
        - 각 문장에서 최적 성능의 n-gram 채택
        - frequency 15회 미만 삭제
 
-4. 2가지 방식으로 극성(감정) 분류 : tonet mkt 는 시장접근법으로 측정한 의사록 어조지수, tonet lex는 사전접근법으로 측정한 의사록 어조지수   
+4. 2가지 방식으로 극성(감정) 분류
 
-   1) 시장적 접근법 : Naive-Bayes classifier 머신러닝을 이용해 시장정보로부터 극성점수 추출 
+  - tonet mkt 는 시장접근법으로 측정한 의사록 어조지수, tonet lex는 사전접근법으로 측정한 의사록 어조지수   
+
+     1) 시장적 접근법 : Naive-Bayes classifier 머신러닝을 이용해 시장정보로부터 극성점수 추출 
 
          - 단어의 상대적 가중치를 결정하기 위해 엔그램을 설명변수로 사용하고 주식 수익률을 종속변수로 사용
          - 4백만개 이상의 문장을 훈련 세트와 테스트 세트로 무작위로 9:1 비율로 분리
@@ -56,7 +58,7 @@
          - 최종 lexicon은 18,685 for hawkish and 21,280 for dovish
          - 평균 ACC 86% (positive precision: 90%, positive recall: 84%, negative precision: 82%, negative recall: 88%) 
 
-   2) 어휘적 접근법 : ngram2vec 및 SentProp 이용
+     2) 어휘적 접근법 : ngram2vec 및 SentProp 이용
 
          - 231,699개 문서를 ngram2vec 훈련시 파라미터 : 5-grams for center words, 5-grams for context words, window size of 5, negative sampling size of 5, and 300 dimensions for vector representation
          - 말뭉치에는 344,293 개의 유니그램이 있으며 최소 빈도 제한은 25이며, 이는 410,902,512 쌍의 ngram을 산출한 이 결과, n-gram 벡터를 사용하여 hawkish 및 dovish 세트의 동일한 크기의 무작위 하위 집합 10개에 대해 에포크 50회 실행 하여 부트스트랩 적용
