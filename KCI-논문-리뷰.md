@@ -44,7 +44,7 @@
        - 각 문장에서 최적 성능의 n-gram 채택
        - frequency 15회 미만 삭제
 
-4. 극성 분류
+4. 2가지 방식으로 극성(감정) 분류 : tonet mkt 는 시장접근법으로 측정한 의사록 어조지수, tonet lex는 사전접근법으로 측정한 의사록 어조지수   
 
    1) 시장적 접근법 : Naive-Bayes classifier 머신러닝을 이용해 시장정보로부터 극성점수 추출 
 
@@ -83,5 +83,8 @@
 
    - Measuring tones of documents from tones of sentences 
 
- 
+#### 목적 : 
 
+ - 증강 테일러 준칙을 고려할 때 현재와 미래의 통화 정책을 설명하는 도움
+
+ - MPB 거시경제 데이터에서 제외된 추가 정보를 전달하는지 여부를 평가 
