@@ -65,10 +65,16 @@
 
 5. 분류기 및 lexicon 검증
 
-         - sentiment indicator 성능 검증 : 어휘집(lexicon)에 포함되지 않은, 2009년 5월부터 2018년 1월까지의 통화정책 결정에 대한 한국은행 총재의 기자회견에서 나온 소개문 2,341 manually classified sentences – out-of-sample test로 매파적, 중립적 및 온건적으로 분류  
-         - lexicon 정확성 검증 : 매파적, 온건적 문장의 60%를 무작위로 선택하여 NBC를 훈련하고 나머지 문장을 테스트 30회 반복 시 평균 ACC 86% 
-             - 시장적접근법 accuracy 68% (positive precision: 63%, positive recall: 75%, positive F1: 68%, negative precision: 74%, negative recall: 62%, negative F1: 67%)
-             - 어휘적접근법 accuracy 67% (positive precision: 69%, positive recall: 71%, positive F1: 70%, negative precision: 65%, negative recall: 62%, negative F1: 63%)
+   1) sentiment indicator 성능 검증 
+
+         - 어휘집(lexicon)에 포함되지 않은, 2009년 5월부터 2018년 1월까지의 통화정책 결정에 대한 한국은행 총재의 기자회견에서 나온 소개문 2,341 manually classified sentences – out-of-sample test로 매파적, 중립적 및 온건적으로 분류  
+
+
+   2) lexicon 정확성 검증 : 매파적, 온건적 문장의 60%를 무작위로 선택하여 NBC를 훈련하고 나머지 문장을 테스트 30회 반복 시 평균 ACC 86% 
+
+         - 시장적접근법 accuracy 68% (positive precision: 63%, positive recall: 75%, positive F1: 68%, negative precision: 74%, negative recall: 62%, negative F1: 67%)
+
+         - 어휘적접근법 accuracy 67% (positive precision: 69%, positive recall: 71%, positive F1: 70%, negative precision: 65%, negative recall: 62%, negative F1: 63%)
 
 6. 감정 평가 : 각 공식 적용
 
