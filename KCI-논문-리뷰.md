@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/109210030/202376175-7de29706-4457-4226-a64f-30ecb8a1ebf2.png)
 1) 금통위 의사록 
 
-   - minutes Financial Markets, Foreign Currecy 의사록 2,3번째 섹션 대상
+   - Financial Markets, Foreign Currecy 의사록 2,3번째 섹션 대상
 2) '금리'를 포함한 연합인포맥스, 연합뉴스, 이데일리 뉴스기사
 
    - header 및 footer 제거된 본문
