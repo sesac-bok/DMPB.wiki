@@ -84,3 +84,5 @@
  - 증강 테일러 준칙을 고려할 때 현재와 미래의 통화 정책을 설명하는 도움
 
  - MPB 거시경제 데이터에서 제외된 추가 정보를 전달하는지 여부를 평가 
+
+https://github.com/entelecheia/eKoNLPy
